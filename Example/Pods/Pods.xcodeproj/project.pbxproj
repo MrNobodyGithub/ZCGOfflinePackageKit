@@ -1,0 +1,794 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1B42B2546C728BE2DC5A365DA5248F9A /* ZCGOfflinePackageKit-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = F89B18848E5011169636512EDE1F89B5 /* ZCGOfflinePackageKit-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		2F5EF8BB89D2B541CE4E0D4C1362EDD1 /* Pods-ZCGOfflinePackageKit_Tests-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = D97456A489B3CEC07BC67E474562CCE1 /* Pods-ZCGOfflinePackageKit_Tests-dummy.m */; };
+		4AE5521045F7307853AC65DAE66F4218 /* ZCGOfflinePackageKit-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = F61A9541DCC1501FA1B4309465233519 /* ZCGOfflinePackageKit-dummy.m */; };
+		4C00BBB7DF968ED69CE50C85F63AADB5 /* Pods-ZCGOfflinePackageKit_Example-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = D5F62A98616EFFE9C14D73BD2E701E6C /* Pods-ZCGOfflinePackageKit_Example-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		86D6680B22A616C06B9DF4CAC29F6933 /* ReplaceMe.m in Sources */ = {isa = PBXBuildFile; fileRef = 55EE24951EC8F3D7EC88AFB9CFEC333B /* ReplaceMe.m */; };
+		9F5F24CE13F1B5D921F78B8F1C1ED5A5 /* Pods-ZCGOfflinePackageKit_Example-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 9D7A21CF00C024A8EF5BB532F0A11851 /* Pods-ZCGOfflinePackageKit_Example-dummy.m */; };
+		AF575E38627896BB67B7B3122C02D4BE /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		CE5E50C72C67CCFA19E7B9EE934DFBCC /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		D9710277F83A2705EA591B6BA47F73EE /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		F887C14BEA7232250BCD0EFE31D7DF77 /* Pods-ZCGOfflinePackageKit_Tests-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 1FB1DBF4734EE48D49CAC14AB651FF39 /* Pods-ZCGOfflinePackageKit_Tests-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		84569002227A1A2CE1F5C3BC0A7D89A7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1A06305F2AD3C84ACE7D349E183B9193;
+			remoteInfo = ZCGOfflinePackageKit;
+		};
+		95F5E1AA90512C736472A4BEC7262A81 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C03797C1E37AB548BE47193B26E5421B;
+			remoteInfo = "Pods-ZCGOfflinePackageKit_Example";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		1BDC017F72C425F07A6BD4524703155E /* Pods-ZCGOfflinePackageKit_Example-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-ZCGOfflinePackageKit_Example-acknowledgements.markdown"; sourceTree = "<group>"; };
+		1FB1DBF4734EE48D49CAC14AB651FF39 /* Pods-ZCGOfflinePackageKit_Tests-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-ZCGOfflinePackageKit_Tests-umbrella.h"; sourceTree = "<group>"; };
+		217ADA62049B8E4312E4F3E37D38BD15 /* Pods-ZCGOfflinePackageKit_Tests */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-ZCGOfflinePackageKit_Tests"; path = Pods_ZCGOfflinePackageKit_Tests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		26922681CC559CD7887E03D5B0682A92 /* ZCGOfflinePackageKit */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = ZCGOfflinePackageKit; path = ZCGOfflinePackageKit.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		2AB4653E5C497CE5F353370DE1E84E9C /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; path = LICENSE; sourceTree = "<group>"; };
+		384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		3BF658AC58043A975218E4D5991390DD /* Pods-ZCGOfflinePackageKit_Tests.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-ZCGOfflinePackageKit_Tests.modulemap"; sourceTree = "<group>"; };
+		4644B881ADD982F759558904B6062F32 /* Pods-ZCGOfflinePackageKit_Tests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-ZCGOfflinePackageKit_Tests-acknowledgements.plist"; sourceTree = "<group>"; };
+		4A07A1EBECBDFBAAC1741F2720F13239 /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; path = README.md; sourceTree = "<group>"; };
+		55EE24951EC8F3D7EC88AFB9CFEC333B /* ReplaceMe.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = ReplaceMe.m; path = ZCGOfflinePackageKit/Classes/ReplaceMe.m; sourceTree = "<group>"; };
+		623B6B2429B03F8B8966F56740D00DFD /* Pods-ZCGOfflinePackageKit_Tests-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-ZCGOfflinePackageKit_Tests-Info.plist"; sourceTree = "<group>"; };
+		69D2AB45D1FAE3268573B55AB670C9CC /* Pods-ZCGOfflinePackageKit_Example.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-ZCGOfflinePackageKit_Example.modulemap"; sourceTree = "<group>"; };
+		6C5452D47A72847C94BBDF4E5CC1E339 /* ZCGOfflinePackageKit.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = ZCGOfflinePackageKit.release.xcconfig; sourceTree = "<group>"; };
+		8DA21C6DDE6E1BBF269F6B8593051704 /* ZCGOfflinePackageKit-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "ZCGOfflinePackageKit-prefix.pch"; sourceTree = "<group>"; };
+		919A686648F71DD49CEE3C5A42BB354D /* Pods-ZCGOfflinePackageKit_Example-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-ZCGOfflinePackageKit_Example-acknowledgements.plist"; sourceTree = "<group>"; };
+		9D7A21CF00C024A8EF5BB532F0A11851 /* Pods-ZCGOfflinePackageKit_Example-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-ZCGOfflinePackageKit_Example-dummy.m"; sourceTree = "<group>"; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		A10DC2B7649E3269C549F2D9F50891CC /* ZCGOfflinePackageKit.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = ZCGOfflinePackageKit.debug.xcconfig; sourceTree = "<group>"; };
+		A40A4C2D5372864AC87C2E2F19F126B6 /* Pods-ZCGOfflinePackageKit_Example */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-ZCGOfflinePackageKit_Example"; path = Pods_ZCGOfflinePackageKit_Example.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		AE0D8BE1834837B496312A4651B5B233 /* Pods-ZCGOfflinePackageKit_Example-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-ZCGOfflinePackageKit_Example-Info.plist"; sourceTree = "<group>"; };
+		B198A6632786CA2B7BF912E5AAD20D98 /* Pods-ZCGOfflinePackageKit_Example.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-ZCGOfflinePackageKit_Example.debug.xcconfig"; sourceTree = "<group>"; };
+		D04477FF5D4A84FFAF4EF0AA25AB550B /* Pods-ZCGOfflinePackageKit_Tests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-ZCGOfflinePackageKit_Tests.release.xcconfig"; sourceTree = "<group>"; };
+		D434B787E1A572EA9D675756AD53415E /* Pods-ZCGOfflinePackageKit_Tests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-ZCGOfflinePackageKit_Tests-acknowledgements.markdown"; sourceTree = "<group>"; };
+		D4CFEF7465D3D53BFC2EE7ADC7ABF3E8 /* ZCGOfflinePackageKit.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = ZCGOfflinePackageKit.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		D5F62A98616EFFE9C14D73BD2E701E6C /* Pods-ZCGOfflinePackageKit_Example-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-ZCGOfflinePackageKit_Example-umbrella.h"; sourceTree = "<group>"; };
+		D6BA12C54CBB708C1865F5BD6691DABC /* Pods-ZCGOfflinePackageKit_Tests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-ZCGOfflinePackageKit_Tests.debug.xcconfig"; sourceTree = "<group>"; };
+		D97456A489B3CEC07BC67E474562CCE1 /* Pods-ZCGOfflinePackageKit_Tests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-ZCGOfflinePackageKit_Tests-dummy.m"; sourceTree = "<group>"; };
+		DBCC958F62CB5DBC40B61B15DFDC81AA /* ZCGOfflinePackageKit.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = ZCGOfflinePackageKit.modulemap; sourceTree = "<group>"; };
+		DECFA786DA0D36673EB8C53DAD5C9545 /* Pods-ZCGOfflinePackageKit_Example.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-ZCGOfflinePackageKit_Example.release.xcconfig"; sourceTree = "<group>"; };
+		E1B7371BC76B78BD781E5AE2C3D7F080 /* ZCGOfflinePackageKit-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "ZCGOfflinePackageKit-Info.plist"; sourceTree = "<group>"; };
+		EF34145098FE88357604A13742348205 /* Pods-ZCGOfflinePackageKit_Example-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-ZCGOfflinePackageKit_Example-frameworks.sh"; sourceTree = "<group>"; };
+		F61A9541DCC1501FA1B4309465233519 /* ZCGOfflinePackageKit-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "ZCGOfflinePackageKit-dummy.m"; sourceTree = "<group>"; };
+		F89B18848E5011169636512EDE1F89B5 /* ZCGOfflinePackageKit-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "ZCGOfflinePackageKit-umbrella.h"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A188215F4CA6FF95F62E4D5FCE37A8C8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AF575E38627896BB67B7B3122C02D4BE /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C8A547DF34336107D4B8E623648A87EB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CE5E50C72C67CCFA19E7B9EE934DFBCC /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F2C0780BC0F6FEFC1E38CF686FDE46C8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D9710277F83A2705EA591B6BA47F73EE /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0992890F17F1AECD8475E9059432918B /* Development Pods */ = {
+			isa = PBXGroup;
+			children = (
+				477F3F058460A55C85FAF2991DB5D9B7 /* ZCGOfflinePackageKit */,
+			);
+			name = "Development Pods";
+			sourceTree = "<group>";
+		};
+		477F3F058460A55C85FAF2991DB5D9B7 /* ZCGOfflinePackageKit */ = {
+			isa = PBXGroup;
+			children = (
+				55EE24951EC8F3D7EC88AFB9CFEC333B /* ReplaceMe.m */,
+				ABB78F94168A7102E5DD8C0E25DF48D5 /* Pod */,
+				C77F3773DD0924096ABF8318C817B686 /* Support Files */,
+			);
+			name = ZCGOfflinePackageKit;
+			path = ../..;
+			sourceTree = "<group>";
+		};
+		47B8DECA217CBF301674B2459ABF7062 /* Pods-ZCGOfflinePackageKit_Tests */ = {
+			isa = PBXGroup;
+			children = (
+				3BF658AC58043A975218E4D5991390DD /* Pods-ZCGOfflinePackageKit_Tests.modulemap */,
+				D434B787E1A572EA9D675756AD53415E /* Pods-ZCGOfflinePackageKit_Tests-acknowledgements.markdown */,
+				4644B881ADD982F759558904B6062F32 /* Pods-ZCGOfflinePackageKit_Tests-acknowledgements.plist */,
+				D97456A489B3CEC07BC67E474562CCE1 /* Pods-ZCGOfflinePackageKit_Tests-dummy.m */,
+				623B6B2429B03F8B8966F56740D00DFD /* Pods-ZCGOfflinePackageKit_Tests-Info.plist */,
+				1FB1DBF4734EE48D49CAC14AB651FF39 /* Pods-ZCGOfflinePackageKit_Tests-umbrella.h */,
+				D6BA12C54CBB708C1865F5BD6691DABC /* Pods-ZCGOfflinePackageKit_Tests.debug.xcconfig */,
+				D04477FF5D4A84FFAF4EF0AA25AB550B /* Pods-ZCGOfflinePackageKit_Tests.release.xcconfig */,
+			);
+			name = "Pods-ZCGOfflinePackageKit_Tests";
+			path = "Target Support Files/Pods-ZCGOfflinePackageKit_Tests";
+			sourceTree = "<group>";
+		};
+		72500885BBE744782142840468A64CF3 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A40A4C2D5372864AC87C2E2F19F126B6 /* Pods-ZCGOfflinePackageKit_Example */,
+				217ADA62049B8E4312E4F3E37D38BD15 /* Pods-ZCGOfflinePackageKit_Tests */,
+				26922681CC559CD7887E03D5B0682A92 /* ZCGOfflinePackageKit */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		80456FFE1F8E5FE0570948DCAE9E5350 /* Targets Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				FE5DD1DF47D395CB4D54F52B5FB03EF8 /* Pods-ZCGOfflinePackageKit_Example */,
+				47B8DECA217CBF301674B2459ABF7062 /* Pods-ZCGOfflinePackageKit_Tests */,
+			);
+			name = "Targets Support Files";
+			sourceTree = "<group>";
+		};
+		ABB78F94168A7102E5DD8C0E25DF48D5 /* Pod */ = {
+			isa = PBXGroup;
+			children = (
+				2AB4653E5C497CE5F353370DE1E84E9C /* LICENSE */,
+				4A07A1EBECBDFBAAC1741F2720F13239 /* README.md */,
+				D4CFEF7465D3D53BFC2EE7ADC7ABF3E8 /* ZCGOfflinePackageKit.podspec */,
+			);
+			name = Pod;
+			sourceTree = "<group>";
+		};
+		C77F3773DD0924096ABF8318C817B686 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				DBCC958F62CB5DBC40B61B15DFDC81AA /* ZCGOfflinePackageKit.modulemap */,
+				F61A9541DCC1501FA1B4309465233519 /* ZCGOfflinePackageKit-dummy.m */,
+				E1B7371BC76B78BD781E5AE2C3D7F080 /* ZCGOfflinePackageKit-Info.plist */,
+				8DA21C6DDE6E1BBF269F6B8593051704 /* ZCGOfflinePackageKit-prefix.pch */,
+				F89B18848E5011169636512EDE1F89B5 /* ZCGOfflinePackageKit-umbrella.h */,
+				A10DC2B7649E3269C549F2D9F50891CC /* ZCGOfflinePackageKit.debug.xcconfig */,
+				6C5452D47A72847C94BBDF4E5CC1E339 /* ZCGOfflinePackageKit.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "Example/Pods/Target Support Files/ZCGOfflinePackageKit";
+			sourceTree = "<group>";
+		};
+		CF1408CF629C7361332E53B88F7BD30C = {
+			isa = PBXGroup;
+			children = (
+				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
+				0992890F17F1AECD8475E9059432918B /* Development Pods */,
+				D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */,
+				72500885BBE744782142840468A64CF3 /* Products */,
+				80456FFE1F8E5FE0570948DCAE9E5350 /* Targets Support Files */,
+			);
+			sourceTree = "<group>";
+		};
+		D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				E4801F62A6B08CD9B5410329F1A18FDE /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		E4801F62A6B08CD9B5410329F1A18FDE /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		FE5DD1DF47D395CB4D54F52B5FB03EF8 /* Pods-ZCGOfflinePackageKit_Example */ = {
+			isa = PBXGroup;
+			children = (
+				69D2AB45D1FAE3268573B55AB670C9CC /* Pods-ZCGOfflinePackageKit_Example.modulemap */,
+				1BDC017F72C425F07A6BD4524703155E /* Pods-ZCGOfflinePackageKit_Example-acknowledgements.markdown */,
+				919A686648F71DD49CEE3C5A42BB354D /* Pods-ZCGOfflinePackageKit_Example-acknowledgements.plist */,
+				9D7A21CF00C024A8EF5BB532F0A11851 /* Pods-ZCGOfflinePackageKit_Example-dummy.m */,
+				EF34145098FE88357604A13742348205 /* Pods-ZCGOfflinePackageKit_Example-frameworks.sh */,
+				AE0D8BE1834837B496312A4651B5B233 /* Pods-ZCGOfflinePackageKit_Example-Info.plist */,
+				D5F62A98616EFFE9C14D73BD2E701E6C /* Pods-ZCGOfflinePackageKit_Example-umbrella.h */,
+				B198A6632786CA2B7BF912E5AAD20D98 /* Pods-ZCGOfflinePackageKit_Example.debug.xcconfig */,
+				DECFA786DA0D36673EB8C53DAD5C9545 /* Pods-ZCGOfflinePackageKit_Example.release.xcconfig */,
+			);
+			name = "Pods-ZCGOfflinePackageKit_Example";
+			path = "Target Support Files/Pods-ZCGOfflinePackageKit_Example";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		0448AE85752BC05F69EBA0C6D4772188 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1B42B2546C728BE2DC5A365DA5248F9A /* ZCGOfflinePackageKit-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4C576B5C2CAE0914D4A19CD246AA5516 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F887C14BEA7232250BCD0EFE31D7DF77 /* Pods-ZCGOfflinePackageKit_Tests-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C211958E2A2142500B7E83D0D332F5A8 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4C00BBB7DF968ED69CE50C85F63AADB5 /* Pods-ZCGOfflinePackageKit_Example-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		1A06305F2AD3C84ACE7D349E183B9193 /* ZCGOfflinePackageKit */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 04DE5BC650A782F09F8B64B74416477D /* Build configuration list for PBXNativeTarget "ZCGOfflinePackageKit" */;
+			buildPhases = (
+				0448AE85752BC05F69EBA0C6D4772188 /* Headers */,
+				88756250B75EF98FFD926F29D4C80F73 /* Sources */,
+				A188215F4CA6FF95F62E4D5FCE37A8C8 /* Frameworks */,
+				073E8172B334482E69FECB42FFB7FFC9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ZCGOfflinePackageKit;
+			productName = ZCGOfflinePackageKit;
+			productReference = 26922681CC559CD7887E03D5B0682A92 /* ZCGOfflinePackageKit */;
+			productType = "com.apple.product-type.framework";
+		};
+		C03797C1E37AB548BE47193B26E5421B /* Pods-ZCGOfflinePackageKit_Example */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E8A4A934B03180216C4DC6542D3D704E /* Build configuration list for PBXNativeTarget "Pods-ZCGOfflinePackageKit_Example" */;
+			buildPhases = (
+				C211958E2A2142500B7E83D0D332F5A8 /* Headers */,
+				9A875B9220FBF57F45AAD941A4A6E27B /* Sources */,
+				C8A547DF34336107D4B8E623648A87EB /* Frameworks */,
+				4DD76E336E790381A8CF4BB8C65592F8 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CCCB48BF635E7216D9B33D0BC05476CE /* PBXTargetDependency */,
+			);
+			name = "Pods-ZCGOfflinePackageKit_Example";
+			productName = Pods_ZCGOfflinePackageKit_Example;
+			productReference = A40A4C2D5372864AC87C2E2F19F126B6 /* Pods-ZCGOfflinePackageKit_Example */;
+			productType = "com.apple.product-type.framework";
+		};
+		EF759CD8CFEF73ABB3721A72D59F8C31 /* Pods-ZCGOfflinePackageKit_Tests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 91587E08A387CD97D81725FFC09615B5 /* Build configuration list for PBXNativeTarget "Pods-ZCGOfflinePackageKit_Tests" */;
+			buildPhases = (
+				4C576B5C2CAE0914D4A19CD246AA5516 /* Headers */,
+				02861442DD363F395F80B4A6DC849B18 /* Sources */,
+				F2C0780BC0F6FEFC1E38CF686FDE46C8 /* Frameworks */,
+				FA6C2AFCC8950E9B9FE0885DBFAB900E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				29BC50F6DB48AFC8B3F7EF7A2D25E895 /* PBXTargetDependency */,
+			);
+			name = "Pods-ZCGOfflinePackageKit_Tests";
+			productName = Pods_ZCGOfflinePackageKit_Tests;
+			productReference = 217ADA62049B8E4312E4F3E37D38BD15 /* Pods-ZCGOfflinePackageKit_Tests */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BFDFE7DC352907FC980B868725387E98 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 72500885BBE744782142840468A64CF3 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C03797C1E37AB548BE47193B26E5421B /* Pods-ZCGOfflinePackageKit_Example */,
+				EF759CD8CFEF73ABB3721A72D59F8C31 /* Pods-ZCGOfflinePackageKit_Tests */,
+				1A06305F2AD3C84ACE7D349E183B9193 /* ZCGOfflinePackageKit */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		073E8172B334482E69FECB42FFB7FFC9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4DD76E336E790381A8CF4BB8C65592F8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FA6C2AFCC8950E9B9FE0885DBFAB900E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		02861442DD363F395F80B4A6DC849B18 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2F5EF8BB89D2B541CE4E0D4C1362EDD1 /* Pods-ZCGOfflinePackageKit_Tests-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		88756250B75EF98FFD926F29D4C80F73 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				86D6680B22A616C06B9DF4CAC29F6933 /* ReplaceMe.m in Sources */,
+				4AE5521045F7307853AC65DAE66F4218 /* ZCGOfflinePackageKit-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9A875B9220FBF57F45AAD941A4A6E27B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9F5F24CE13F1B5D921F78B8F1C1ED5A5 /* Pods-ZCGOfflinePackageKit_Example-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		29BC50F6DB48AFC8B3F7EF7A2D25E895 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "Pods-ZCGOfflinePackageKit_Example";
+			target = C03797C1E37AB548BE47193B26E5421B /* Pods-ZCGOfflinePackageKit_Example */;
+			targetProxy = 95F5E1AA90512C736472A4BEC7262A81 /* PBXContainerItemProxy */;
+		};
+		CCCB48BF635E7216D9B33D0BC05476CE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = ZCGOfflinePackageKit;
+			target = 1A06305F2AD3C84ACE7D349E183B9193 /* ZCGOfflinePackageKit */;
+			targetProxy = 84569002227A1A2CE1F5C3BC0A7D89A7 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		11C5A7A9FDEACC30DB5D336DE7E73711 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D04477FF5D4A84FFAF4EF0AA25AB550B /* Pods-ZCGOfflinePackageKit_Tests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-ZCGOfflinePackageKit_Tests/Pods-ZCGOfflinePackageKit_Tests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-ZCGOfflinePackageKit_Tests/Pods-ZCGOfflinePackageKit_Tests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		44386EF9B5829808EFC1664B9F05184D /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = DECFA786DA0D36673EB8C53DAD5C9545 /* Pods-ZCGOfflinePackageKit_Example.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-ZCGOfflinePackageKit_Example/Pods-ZCGOfflinePackageKit_Example-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-ZCGOfflinePackageKit_Example/Pods-ZCGOfflinePackageKit_Example.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		7EE7A78859F657F6BEFC651185B43192 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Release;
+		};
+		84AD583D785C7F6B0DA423CDE0AFB5C4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A10DC2B7649E3269C549F2D9F50891CC /* ZCGOfflinePackageKit.debug.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/ZCGOfflinePackageKit/ZCGOfflinePackageKit-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/ZCGOfflinePackageKit/ZCGOfflinePackageKit-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/ZCGOfflinePackageKit/ZCGOfflinePackageKit.modulemap";
+				PRODUCT_MODULE_NAME = ZCGOfflinePackageKit;
+				PRODUCT_NAME = ZCGOfflinePackageKit;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		996BE7FC17D04C53A2606F085C1FA3D2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D6BA12C54CBB708C1865F5BD6691DABC /* Pods-ZCGOfflinePackageKit_Tests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-ZCGOfflinePackageKit_Tests/Pods-ZCGOfflinePackageKit_Tests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-ZCGOfflinePackageKit_Tests/Pods-ZCGOfflinePackageKit_Tests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		D299434AB35E7FD6F7921C8EF24742FF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_DEBUG=1",
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Debug;
+		};
+		D6574A3DC274C790D1D3DF53F1533E81 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = B198A6632786CA2B7BF912E5AAD20D98 /* Pods-ZCGOfflinePackageKit_Example.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-ZCGOfflinePackageKit_Example/Pods-ZCGOfflinePackageKit_Example-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-ZCGOfflinePackageKit_Example/Pods-ZCGOfflinePackageKit_Example.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		E16F212D18686E1AA1E9EA3E558D0B4C /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6C5452D47A72847C94BBDF4E5CC1E339 /* ZCGOfflinePackageKit.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/ZCGOfflinePackageKit/ZCGOfflinePackageKit-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/ZCGOfflinePackageKit/ZCGOfflinePackageKit-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/ZCGOfflinePackageKit/ZCGOfflinePackageKit.modulemap";
+				PRODUCT_MODULE_NAME = ZCGOfflinePackageKit;
+				PRODUCT_NAME = ZCGOfflinePackageKit;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		04DE5BC650A782F09F8B64B74416477D /* Build configuration list for PBXNativeTarget "ZCGOfflinePackageKit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				84AD583D785C7F6B0DA423CDE0AFB5C4 /* Debug */,
+				E16F212D18686E1AA1E9EA3E558D0B4C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D299434AB35E7FD6F7921C8EF24742FF /* Debug */,
+				7EE7A78859F657F6BEFC651185B43192 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		91587E08A387CD97D81725FFC09615B5 /* Build configuration list for PBXNativeTarget "Pods-ZCGOfflinePackageKit_Tests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				996BE7FC17D04C53A2606F085C1FA3D2 /* Debug */,
+				11C5A7A9FDEACC30DB5D336DE7E73711 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E8A4A934B03180216C4DC6542D3D704E /* Build configuration list for PBXNativeTarget "Pods-ZCGOfflinePackageKit_Example" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D6574A3DC274C790D1D3DF53F1533E81 /* Debug */,
+				44386EF9B5829808EFC1664B9F05184D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+}

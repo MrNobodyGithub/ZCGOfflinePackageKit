@@ -1,0 +1,16 @@
+PODS:
+  - ZCGOfflinePackageKit (0.1.0)
+
+DEPENDENCIES:
+  - ZCGOfflinePackageKit (from `../`)
+
+EXTERNAL SOURCES:
+  ZCGOfflinePackageKit:
+    :path: "../"
+
+SPEC CHECKSUMS:
+  ZCGOfflinePackageKit: 29b2abf4d188f29245ac5df78aa9ae58363ad2f1
+
+PODFILE CHECKSUM: 116609d0ad00009c246986c3cff50097ced1aa62
+
+COCOAPODS: 1.16.2

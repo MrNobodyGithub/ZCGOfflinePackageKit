@@ -1,0 +1,6 @@
+framework module ZCGOfflinePackageKit {
+  umbrella header "ZCGOfflinePackageKit-umbrella.h"
+
+  export *
+  module * { export * }
+}
