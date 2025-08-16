@@ -1,0 +1,13 @@
+use_frameworks!
+
+platform :ios, '10.0'
+
+target 'ZCGOfflinePackageKit_Example' do
+  pod 'ZCGOfflinePackageKit', :path => '../'
+
+  target 'ZCGOfflinePackageKit_Tests' do
+    inherit! :search_paths
+
+    
+  end
+end
